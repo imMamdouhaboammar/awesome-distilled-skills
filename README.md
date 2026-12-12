@@ -2,7 +2,7 @@
 
 > Curated, auto-categorized, and cross-linked repository of verified **Agent Skills** extracted by [`distill-anything`](https://github.com/imMamdouhaboammar/distill-anything).
 
-![Skills](https://img.shields.io/badge/skills-1-blue?style=flat-square) ![Patterns](https://img.shields.io/badge/verified%20patterns-2-brightgreen?style=flat-square) ![Languages](https://img.shields.io/badge/languages-1-orange?style=flat-square)
+![Skills](https://img.shields.io/badge/skills-2-blue?style=flat-square) ![Patterns](https://img.shields.io/badge/verified%20patterns-3-brightgreen?style=flat-square) ![Languages](https://img.shields.io/badge/languages-1-orange?style=flat-square)
 
 Every skill in this repository is:
 - **Token-capped** (`SKILL.md` <= 1,200 tokens, pattern files <= 900 tokens)
@@ -26,23 +26,33 @@ Every skill in this repository is:
 
 _Deterministic transitions, atomic updates, caching, and transactional integrity._
 
-- <a id="skill-cli-anything"></a>**[cli-anything](skills/cli-anything/SKILL.md)** (`Python` · `production` · 2 patterns · from [CLI-Anything](https://github.com/HKUDS/CLI-Anything)) — Engineering playbook distilled from CLI-Anything (python, production). Use when designing or reviewing api_boundary, state_management where Shotcut documents one editing session per process. Its REPL replaces the active project, and its XML….
+- <a id="skill-cli-anything"></a>**[cli-anything](skills/cli-anything/SKILL.md)** (`Python` · `production` · 2 patterns · from [CLI-Anything](https://github.com/HKUDS/CLI-Anything)) — Engineering playbook distilled from CLI-Anything (python, production). Use when designing or reviewing api_boundary, state_management where Shotcut documents one editing session per process. Its REPL replaces the active project, and its XML…. — _Related:_ [`auction-gym`](#skill-auction-gym)
+
+### Testing & Verification
+
+_Property testing, deterministic harnesses, contract tests, and CI invariants._
+
+- <a id="skill-auction-gym"></a>**[auction-gym](skills/auction-gym/SKILL.md)** (`Python` · `research_prototype` · 1 patterns · from [auction-gym](https://github.com/amazon-science/auction-gym)) — Engineering playbook distilled from auction-gym (python, research_prototype). Use when designing or reviewing testing_verification where The reference driver fixes one ad slot per auction.. — _Related:_ [`cli-anything`](#skill-cli-anything)
 
 ### API Boundaries & Protocols
 
 _Wire contracts, validation boundaries, serialization, and backward compatibility._
 
-- <a id="skill-cli-anything"></a>**[cli-anything](skills/cli-anything/SKILL.md)** (`Python` · `production` · 2 patterns · from [CLI-Anything](https://github.com/HKUDS/CLI-Anything)) — Engineering playbook distilled from CLI-Anything (python, production). Use when designing or reviewing api_boundary, state_management where Shotcut documents one editing session per process. Its REPL replaces the active project, and its XML….
+- <a id="skill-cli-anything"></a>**[cli-anything](skills/cli-anything/SKILL.md)** (`Python` · `production` · 2 patterns · from [CLI-Anything](https://github.com/HKUDS/CLI-Anything)) — Engineering playbook distilled from CLI-Anything (python, production). Use when designing or reviewing api_boundary, state_management where Shotcut documents one editing session per process. Its REPL replaces the active project, and its XML…. — _Related:_ [`auction-gym`](#skill-auction-gym)
 
 ## Browse by Language
 
 ### Python
 
+- **[auction-gym](skills/auction-gym/SKILL.md)** — 1 patterns · Domains: `testing_verification`
 - **[cli-anything](skills/cli-anything/SKILL.md)** — 2 patterns · Domains: `api_boundary`, `state_management`
 
 ## Skill Cross-Link Map
 
-_Cross-links appear automatically once 2 or more skills share engineering domains or languages._
+| Skill | Language | Domains | Related Skills |
+| :--- | :--- | :--- | :--- |
+| [auction-gym](skills/auction-gym/SKILL.md) | Python | `testing_verification` | [cli-anything](skills/cli-anything/SKILL.md) (same lang) |
+| [cli-anything](skills/cli-anything/SKILL.md) | Python | `api_boundary`, `state_management` | [auction-gym](skills/auction-gym/SKILL.md) (same lang) |
 
 ## Using a Skill
 
